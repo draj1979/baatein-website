@@ -223,7 +223,10 @@ section.band.alt { background: var(--surface); }
 .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 60; display: inline-flex; align-items: center; gap: 10px; background: #1fa855; color: #fff; padding: 12px 18px 12px 14px; border-radius: 999px; font-weight: 600; font-size: 0.92rem; box-shadow: 0 10px 28px rgba(15, 80, 40, 0.35); }
 .wa-float:hover { background: #188a46; text-decoration: none; }
 .wa-float svg { width: 24px; height: 24px; }
-@media (max-width: 600px) { .wa-float span { display: none; } .wa-float { padding: 14px; right: 14px; bottom: 14px; } }
+.call-float { position: fixed; left: 20px; bottom: 20px; z-index: 60; display: inline-flex; align-items: center; gap: 10px; background: var(--indigo); color: #fff; padding: 12px 18px 12px 14px; border-radius: 999px; font-weight: 600; font-size: 0.92rem; box-shadow: 0 10px 28px rgba(31, 44, 120, 0.35); }
+.call-float:hover { background: #3446ad; text-decoration: none; }
+.call-float svg { width: 24px; height: 24px; }
+@media (max-width: 600px) { .wa-float span, .call-float span { display: none; } .wa-float { padding: 14px; right: 14px; bottom: 14px; } .call-float { padding: 14px; left: 14px; bottom: 14px; } }
 
 /* Founder photos */
 .photo { flex: none; width: 88px; height: 88px; border-radius: 20px; object-fit: cover; background: var(--indigo-soft); box-shadow: 0 4px 14px rgba(20, 26, 46, 0.15); }
