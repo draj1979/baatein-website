@@ -3,7 +3,7 @@
 Marketing site for Smartleads, WhatsApp AI agents by Inferex Pvt Ltd. Plain HTML, CSS and a few lines of JavaScript: no build step, no dependencies.
 
 - `index.html`, `styles.css`, `main.js`: the page
-- `assets/logo.svg`: the robot logo (also the favicon)
+- `assets/logo3.jpg`: the site logo and favicon
 - `vercel.json`: security headers (strict CSP, HSTS) and caching
 
 Preview locally: `python3 -m http.server 8080` and open http://localhost:8080
